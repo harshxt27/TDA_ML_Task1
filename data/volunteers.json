@@ -1,0 +1,21 @@
+
+{
+  "volunteers": [
+    {
+      "name": "Workshop lead",
+      "role": "lead",
+      "available_start": "15:30",
+      "available_end": "17:00",
+      "knows_exercise": true,
+      "assigned_room": "primary_room"
+    },
+    {
+      "name": "Exercise volunteer",
+      "role": "exercise_support",
+      "available_start": "16:00",
+      "available_end": "17:00",
+      "knows_exercise": true,
+      "assigned_room": "second_room_only"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+
+{
+  "rooms": [
+    {
+      "name": "Lab 1",
+      "booking_status": "confirmed",
+      "booked_for_event": true,
+      "available_start": "15:30",
+      "available_end": "17:00",
+      "seating_capacity": null,
+      "working_pc_count": 34,
+      "inventory_pc_count": 40,
+      "projector": true
+    },
+    {
+      "name": "Lab 2",
+      "booking_status": "not_booked",
+      "booked_for_event": false,
+      "available_start": "15:30",
+      "available_end": "16:00",
+      "seating_capacity": null,
+      "working_pc_count": null,
+      "projector": null
+    },
+    {
+      "name": "Seminar Hall",
+      "booking_status": "awaiting_confirmation",
+      "booked_for_event": false,
+      "available_start": "15:30",
+      "available_end": "17:00",
+      "seating_capacity": 70,
+      "working_pc_count": 0,
+      "projector": true
+    }
+  ]
+}

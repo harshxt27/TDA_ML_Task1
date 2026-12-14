@@ -1,0 +1,12 @@
+
+{
+  "department_devices": {
+    "device_type": "laptop",
+    "count": 6,
+    "python_installed": true,
+    "available_start": "16:00",
+    "available_end": "17:00",
+    "request_required": true,
+    "request_status": "not_requested"
+  }
+}
